@@ -1,0 +1,14 @@
+
+/* search bar */
+#ucityname::placeholder{
+    color:rgb(14, 93, 161);
+}
+#ucityname{
+    box-shadow: none;
+
+}
+
+/* sub-headings */
+.sub-heading{
+    color:rgb(14, 93, 161);
+}

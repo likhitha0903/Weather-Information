@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- title -->
+    <title>Sky Cast</title>
+    <!-- favicon -->
+     <link rel="shortcut icon" href="./assets/Hot-temperature.png" type="image/png">
+     <!-- bootstrap-cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- external-css -->
+     <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="container d-flex my-4 ">
+      <input type="text" class="form-control" id="ucityname" placeholder="Search for cities">
+      <button class="btn btn-outline-primary" onclick="fetchWeather()">Search</button>
+    </div>
+
+    <div class="container">
+      <div class="d-flex justify-content-evenly align-items-center border my-4 p-2">
+        <div>
+          <h2 class="location-name fs-1">Visakhapatnam</h2>
+          <p class="temp fs-4 mx-2">27<sup class="deg">&deg;</sup><span class="celcius">C</span></p>
+        </div>
+        <img src="./assets/sun-img.jpeg" width="80px" height="50px" class="weather-img rounded-pill">
+      </div>
+    
+        <div class="weather-info">
+          <div class="row">
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              <p class="realfeel border p-3"><span class="sub-heading"><i class="bi bi-thermometer-half"></i>Real Fell</span><br><span class="fs-2">27<sup class="deg">&deg;</sup></span></p>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              <p class="wind border p-3"><span class="sub-heading"><i class="bi bi-wind"></i> Wind NW</span><br><span class="fs-2">15 km/h</span></p>
+              <!-- <p class="card wind">Wind NW 15Km/h</p> -->
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              <p class="humidity border p-3"><span class="sub-heading"><i class="bi bi-moisture"></i> Humidity</span><br><span class="fs-2">79 %</span></p>
+              <!-- <p class="card humidity">Humidity 79%</p> -->
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              <p class="cloud-coverage border p-3"><span class="sub-heading"><i class="bi bi-clouds"></i> Cloud Coverage</span><br><span class="fs-2">30 %</span></p>
+              <!-- <p class="card cloud-coverage">Cloud Coverage 30%</p> -->
+            </div>
+          </div>
+            
+        </div>
+    </div>
+
+
+    <!-- scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- external-js -->
+     <script src="script.js"></script>
+  </body>
+</html>
